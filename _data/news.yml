@@ -15,8 +15,8 @@
   text: I began my Ph.D. in Mechanical Engineering at the University of Michigan.
   zh: '进入密歇根大学机械工程系攻读博士学位。'
 - month: "2024-06"
-  text: 'I graduated from Huazhong University of Science and Technology with Outstanding Graduate honors. I am grateful to Professors Bin Li, Huan Zhao, and Wenyong Yu for their guidance.'
-  zh: '本科毕业于华中科技大学，获评优秀毕业生。感谢李斌、赵欢和余文勇老师的指导。'
+  text: 'I graduated from Huazhong University of Science and Technology with Outstanding Graduate honors. I am grateful to Professors <a href="https://en-mse.hust.edu.cn/info/1055/1255.htm">Bin Li</a>, <a href="https://en-mse.hust.edu.cn/info/1103/2733.htm">Huan Zhao</a>, and <a href="https://en-mse.hust.edu.cn/info/1120/2103.htm">Wenyong Yu</a> for their guidance.'
+  zh: '本科毕业于华中科技大学，获评优秀毕业生。感谢<a href="https://nerc.hust.edu.cn/info/1395/1481.htm">李斌</a>、<a href="https://mse.hust.edu.cn/info/1142/1342.htm">赵欢</a>和<a href="https://mse.hust.edu.cn/info/1145/1440.htm">余文勇</a>老师的指导。'
 - month: "2024-01"
   text: '<em>Knowledge-Based Systems</em> accepted our <a href="https://doi.org/10.1016/j.knosys.2024.111451">paper on feature matching for defect segmentation</a>.'
   zh: '我们关于特征匹配与缺陷分割的<a href="https://doi.org/10.1016/j.knosys.2024.111451">论文</a>获 <em>Knowledge-Based Systems</em> 录用。'
