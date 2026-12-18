@@ -1,0 +1,58 @@
+- key: chen2026light
+  year: 2026
+  title: "Light SDI-NAS: Lightweight Convolutional Neural Networks for Surface Defect Segmentation Based on Neural Architecture Search"
+  authors: Qingshi Chen, Biao Chen, Xianshi Jia, Kai Li
+  role: Corresponding author
+  venue: Applied Sciences
+  volume: "16"
+  issue: "8"
+  pages: "3875"
+  doi: 10.3390/app16083875
+  pdf: https://www.mdpi.com/2076-3417/16/8/3875/pdf
+  selected: true
+- key: chen2025bayes
+  year: 2025
+  title: "Bayes-DIC Net: Estimating Digital Image Correlation Uncertainty with Bayesian Neural Networks"
+  authors: Biao Chen, Zhenhua Lei, Yahui Zhang, Tongzhi Niu
+  venue: arXiv
+  arxiv: "2512.04323"
+  pdf: https://arxiv.org/pdf/2512.04323
+  selected: true
+- key: chen2024feature
+  year: 2024
+  title: Feature matching driven background generalization neural networks for surface defect segmentation
+  authors: Biao Chen, Tongzhi Niu, Ruoqi Zhang, Hang Zhang, Yuchen Lin, Bin Li
+  venue: Knowledge-Based Systems
+  volume: "287"
+  pages: "111451"
+  doi: 10.1016/j.knosys.2024.111451
+  pdf: /mypaper/Match.pdf
+- key: niu2024scoring
+  year: 2024
+  title: Scoring Bayesian Neural Networks for learning from inconsistent labels in surface defect segmentation
+  authors: Tongzhi Niu, Biao Chen, Qianhang Lyu, Bei Li, Wei Luo, Zhenrong Wang, Bin Li
+  venue: Measurement
+  volume: "225"
+  pages: "113998"
+  doi: 10.1016/j.measurement.2023.113998
+  pdf: /mypaper/ScoreBNN.pdf
+- key: chen2024anet
+  year: 2024
+  title: "A-Net: An A-Shape Lightweight Neural Network for Real-Time Surface Defect Segmentation"
+  authors: Biao Chen, Tongzhi Niu, Wenyong Yu, Ruoqi Zhang, Zhenrong Wang, Bin Li
+  venue: IEEE Transactions on Instrumentation and Measurement
+  volume: "73"
+  pages: "1--14"
+  doi: 10.1109/TIM.2023.3341115
+  pdf: /mypaper/ANet.pdf
+  code: https://github.com/Max-Chenb/A-Net
+  selected: true
+- key: niu2023background
+  year: 2023
+  title: Background-Adaptive Surface Defect Detection Neural Networks via Positive Samples
+  authors: Tongzhi Niu, Biao Chen, Zhenrong Wang, Ruoqi Zhang, Bin Li
+  role: Co-first author
+  venue: 49th Annual Conference of the IEEE Industrial Electronics Society (IECON)
+  conference: true
+  pages: "1--9"
+  doi: 10.1109/IECON51785.2023.10312239

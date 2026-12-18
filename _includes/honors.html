@@ -1,0 +1,5 @@
+<ul class="history honors">
+  {% for honor in site.data.honors %}
+  <li><span>{{ honor.year }}</span><div>{% if honor.url %}<a href="{{ honor.url }}">{{ honor.title }}</a>{% else %}{{ honor.title }}{% endif %}</div></li>
+  {% endfor %}
+</ul>

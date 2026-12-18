@@ -1,0 +1,146 @@
+:root {
+  --navy: #00274c;
+  --ink: #24394c;
+  --muted: #52697e;
+  --link: #075e91;
+  --line: #dce4e9;
+  --maize: #ffcb05;
+  --serif: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box }
+body { margin: 0; background: white; color: var(--ink); font: 17px/1.65 "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+a { color: var(--link); text-underline-offset: .2em; text-decoration: none }
+a:hover, summary:hover { text-decoration: underline }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid #1778a5; outline-offset: 4px }
+.wrap { width: min(100% - 96px, 1024px); margin-inline: auto }
+.skip { position: fixed; top: -10em; background: white; padding: 12px; z-index: 2 }
+.skip:focus { top: 0 }
+h1,h2,h3,p,ul { margin: 0 }
+h1,h2,h3,.brand { color: var(--navy) }
+h1,h2 { font-family: var(--serif); font-weight: 500; line-height: 1.12; letter-spacing: -.035em }
+h1 { font-size: clamp(2.7rem, 5vw, 3.6rem) }
+h2 { font-size: 2.15rem }
+svg { width: 1.2em; height: 1.2em; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linejoin: round; stroke-linecap: round }
+.mast { border-bottom: 1px solid var(--line) }
+.bar, nav, .heading, .foot, .foot div, .contact, .contact a, .cv-link { display: flex; align-items: center }
+.bar, .heading, .foot { justify-content: space-between }
+.bar { min-height: 84px }
+.brand { font: bold 2.1rem/1 var(--serif); letter-spacing: -.09em }
+.brand span { color: #e7ad00; margin-left: .035em }
+.brand:hover, nav a:hover { text-decoration: none }
+nav { gap: clamp(24px, 3.1vw, 42px); font-size: .96rem; font-weight: 600 }
+nav a { color: var(--ink); position: relative; padding-block: 10px }
+nav a:not(.cv-link)::after { content: ""; position: absolute; bottom: 3px; inset-inline: 0; height: 3px; background: var(--maize); transform: scaleX(0) }
+nav a[aria-current]::after, nav a:hover::after { transform: scaleX(1) }
+.cv-link, .print { background: var(--navy); border-radius: 6px; color: white; gap: 7px; padding: 8px 17px; font-size: .94rem }
+.cv-link:hover, .print:hover { background: var(--link) }
+.intro { display: grid; grid-template-columns: minmax(0,1fr) 246px; column-gap: clamp(45px, 7vw, 105px); padding: 65px 16px 60px 0 }
+.identity h1 { font-size: clamp(3.5rem, 5.5vw, 4.75rem); line-height: 1; letter-spacing: -.05em }
+.identity h1 span { font: 400 .45em/1 KaiTi, STKaiti, "Songti SC", serif; color: var(--muted); letter-spacing: .06em; display: inline-block; margin-left: .22em; vertical-align: .13em }
+.role { color: var(--navy); font-size: 1.25rem; line-height: 1.4; font-weight: 600; margin-top: 20px; text-wrap: balance }
+.university { font-size: 1.12rem; color: var(--muted); margin-top: 1px }
+.portrait { grid-area: 1/2/3/3; position: relative; align-self: center; aspect-ratio: 4/5; isolation: isolate }
+.portrait::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; border-radius: 14px; background: var(--maize); z-index: -1 }
+.portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 32%; border-radius: 13px; position: absolute }
+.bio p { margin-top: 1rem }
+.bio p:first-child { margin-top: 1.4rem }
+.bio a, .timeline a, .history a { font-weight: 600 }
+.contact { gap: 28px; margin-top: 24px; font-size: 1rem }
+.contact a { gap: 8px; color: var(--navy) }
+.github { fill: currentColor; stroke: none }
+.block { padding: 38px 0 43px; border-top: 1px solid var(--line) }
+.heading { gap: 14px; flex-wrap: wrap }
+.block .heading { margin-bottom: 23px }
+.more { font-size: .935rem; font-weight: 600; white-space: nowrap }
+.more span { font-size: 1.25em; margin-left: 4px }
+.timeline, .history { padding: 0; list-style: none; display: grid; gap: 14px }
+.timeline li, .history li { display: grid; grid-template-columns: 112px 1fr; gap: 14px; line-height: 1.55 }
+time, .history li > span { color: var(--muted); font-size: .94rem; font-variant-numeric: tabular-nums; font-weight: 600; padding-top: .13rem }
+.sheet { max-width: 844px; margin: 58px auto 72px }
+.sheet h2 { font-size: 1.9rem; margin: 42px 0 20px; padding-top: 26px; border-top: 1px solid var(--line) }
+.sheet > h1 + .history { margin: 36px 0 }
+.history { gap: 22px }
+.history li { grid-template-columns: 145px 1fr }
+.history strong { color: var(--navy) }
+.history p { color: var(--muted); margin-top: 4px }
+.honors { gap: 14px }
+.honors li { grid-template-columns: 75px 1fr }
+.service { padding-left: 22px; margin-top: 8px }
+.paper + .paper { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 24px }
+.paper h3 { font-size: 1.16rem; font-weight: 600; line-height: 1.4; margin-bottom: 7px }
+.paper h3 a { color: inherit }
+.paper p { font-size: .97rem }
+.paper strong { color: var(--navy) }
+.venue,.credit { color: var(--muted) }
+.resources { display: flex; gap: 18px; margin-top: 9px; font-size: .88rem; font-weight: 600; flex-wrap: wrap }
+summary { color: var(--link); cursor: pointer }
+details { min-width: 0 }
+details[open] { width: 100% }
+pre { font-size: .88rem; background: #f1f5f8; color: var(--ink); white-space: pre-wrap; overflow-wrap: anywhere; padding: 16px; border-radius: 6px; font-weight: 400; user-select: all }
+.project h2 { font-family: inherit; font-size: 1.22rem; letter-spacing: 0; line-height: 1.45; font-weight: 600 }
+.project img { display: block; width: 100%; max-height: 540px; object-fit: contain }
+.print { font-family: inherit; border: 0; cursor: pointer; padding: 12px 16px }
+.cv-intro { margin-top: 15px; overflow-wrap: anywhere }
+.foot { border-top: 1px solid var(--line); padding: 27px 0 36px; color: var(--muted); font-size: .9rem; gap: 15px; flex-wrap: wrap }
+.foot div { gap: 21px }
+.foot a { color: var(--muted) }
+@media screen and (max-width: 940px) {
+  .wrap { width: calc(100% - 72px) }
+  .intro { grid-template-columns: minmax(0,1fr) 190px; column-gap: 34px; padding-block: 45px }
+  .portrait { grid-row: 1; width: 148px; justify-self: end; margin-bottom: 10px }
+  .identity { align-self: center }
+  .bio { grid-column: 1/-1 }
+  .bio p:first-child { margin-top: 2rem }
+}
+@media screen and (max-width: 700px) {
+  body { font-size: 16px; line-height: 1.58 }
+  .wrap { width: calc(100% - 42px) }
+  .bar { position: relative; display: block; padding: 17px 0 8px }
+  .brand { font-size: 1.85rem }
+  nav { margin-top: 9px; justify-content: space-between; gap: 0; font-size: clamp(.78rem, 3.7vw, .94rem) }
+  .cv-link { position: absolute; right: 0; top: 15px; padding: 6px 12px; font-size: .84rem }
+  .intro { grid-template-columns: minmax(0,1fr) clamp(82px, 25vw, 125px); padding: 30px 0 32px; column-gap: 14px }
+  .identity h1 { font-size: clamp(1.83rem, 8.5vw, 3rem) }
+  .identity h1 span { font-size: .5em; margin-left: 0 }
+  .role { font-size: .97rem; margin-top: 10px; line-height: 1.35 }
+  .university { font-size: .89rem; margin-top: 4px; line-height: 1.4 }
+  .portrait { width: calc(100% - 7px); margin-right: 7px }
+  .portrait img, .portrait::before { border-radius: 7px }
+  .portrait::before { inset: 6px -6px -6px 6px }
+  .bio p:first-child { margin-top: 21px }
+  .contact { justify-content: space-between; gap: 5px; font-size: clamp(.78rem,3.7vw,.97rem); margin-top: 20px }
+  .contact a { gap: 5px; min-height: 36px }
+  .block { padding: 27px 0 }
+  .block .heading { margin-bottom: 19px }
+  h2, .sheet h2 { font-size: 1.65rem }
+  .sheet { margin: 33px auto 42px }
+  .sheet h2 { margin-top: 29px; padding-top: 20px }
+  .sheet h1 { font-size: 2.35rem }
+  .more { font-size: .86rem }
+  .timeline li { grid-template-columns: 72px 1fr; gap: 10px }
+  time, .history li > span { font-size: .82rem }
+  .history li { display: block }
+  .history li > span { display: block; margin-bottom: 3px }
+  .honors li { display: grid; grid-template-columns: 40px 1fr; gap: 9px }
+  .paper h3, .project h2 { font-size: 1.05rem }
+  .paper p { font-size: .93rem }
+  .foot div { gap: 15px }
+}
+@media print {
+  @page { margin: 16mm }
+  .mast,.foot,.print,.skip,.resources { display: none }
+  body { font: 10pt/1.35 Arial, sans-serif; color: black }
+  .sheet, .wrap { margin: 0; max-width: none; width: 100% }
+  .sheet h1 { font-size: 26pt }
+  .sheet h2 { font-size: 15pt; margin: 11pt 0 7pt; padding-top: 6pt; break-after: avoid }
+  .paper h3 { font-size: 11pt; margin-bottom: 4pt }
+  .paper p, .history li > span { font-size: 10pt }
+  .paper + .paper { padding-top: 10pt; margin-top: 10pt }
+  .paper, .history li, .service { break-inside: avoid }
+  .history { display: block }
+  .history li { margin-top: 4pt; grid-template-columns: 82pt 1fr; line-height: 1.3 }
+  .history p { margin-top: 1pt }
+  .honors li { grid-template-columns: 35pt 1fr }
+  .cv-papers { break-before: page }
+  a { color: inherit }
+}

@@ -1,0 +1,29 @@
+{% if paper.arxiv %}{% assign link = paper.arxiv | prepend: 'https://arxiv.org/abs/' %}{% else %}{% assign link = paper.doi | prepend: 'https://doi.org/' %}{% endif %}
+<article class="paper" id="{{ paper.key }}">
+  <h3><a href="{{ link }}">{{ paper.title | escape }}</a></h3>
+  {% capture byline %}<strong>Biao Chen</strong>{% if paper.role %} <span class="credit">({{ paper.role }})</span>{% endif %}{% endcapture %}
+  <p>{{ paper.authors | replace: 'Biao Chen', byline }}</p>
+  <p class="venue"><em>{{ paper.venue }}</em>{% if paper.arxiv %} {{ paper.arxiv }} · Preprint{% endif %}{% if paper.volume %} {{ paper.volume }}{% endif %}{% if paper.issue %}({{ paper.issue }}){% endif %}{% if paper.pages %}, {{ paper.pages | replace: '--', '–' }}{% endif %} · {{ paper.year }}</p>
+  {% unless page.section == 'cv' %}
+  <div class="resources">
+    <a href="{{ link }}">{% if paper.arxiv %}arXiv{% else %}DOI{% endif %}</a>
+    {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% endif %}
+    {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+    <details>
+      <summary>BibTeX</summary>
+      <pre><code>@{% if paper.conference %}inproceedings{% elsif paper.arxiv %}misc{% else %}article{% endif %}{{ '{' }}{{ paper.key }},
+  title = {{ '{' }}{{ '{' }}{{ paper.title | escape }}}},
+  author = {{ '{' }}{{ paper.authors | replace: ', ', ' and ' }}},
+  year = {{ '{' }}{{ paper.year }}},{% if paper.arxiv %}
+  eprint = {{ '{' }}{{ paper.arxiv }}},
+  archivePrefix = {arXiv}{% else %}
+  {% if paper.conference %}booktitle{% else %}journal{% endif %} = {{ '{' }}{{ paper.venue }}},{% if paper.volume %}
+  volume = {{ '{' }}{{ paper.volume }}},{% endif %}{% if paper.issue %}
+  number = {{ '{' }}{{ paper.issue }}},{% endif %}
+  pages = {{ '{' }}{{ paper.pages }}},
+  doi = {{ '{' }}{{ paper.doi }}}{% endif %}
+}</code></pre>
+    </details>
+  </div>
+  {% endunless %}
+</article>

@@ -1,20 +1,13 @@
-<!-- # GuangLun means Nimbus in Chinese -->
+# Biao Chen
 
-<!-- My name is **Hanlin Cai (Lance, 蔡汉霖)**. Here is my personal website. Welcome to fork for free! -->
+Academic website at [max-chenb.github.io](https://max-chenb.github.io/), built with Jekyll.
 
-<!-- Besides, [my Chinese Website](https://mieclance.club/) averages over 200+ unique visits monthly, [my Zhihu](https://www.zhihu.com/people/chlire) account has more than 1500+ followers and 15000+ likes. In addition, [my Bilibili](https://space.bilibili.com/594030035) (Chinese YouTube) possesses around 2000 fans.
+- Edit the introduction in `index.md` and contact information in `_config.yml`.
+- Keep `_data/news.yml` in reverse chronological order. Home shows five entries and `/news/` shows all years.
+- Update `_data/papers.yml` for publications, BibTeX and the CV. Use `selected: true` to feature a paper.
+- Experience and CV share `_includes/experience.html` and `_data/honors.yml`. The archived Projects page (`projects.md` and `_data/projects.yml`) is excluded from the site.
+- Run `jekyll serve` with a local Jekyll installation. The site uses no custom plugins.
 
-## Update and News
+The build exclusions in `_config.yml` control the generated site only. Files committed to a public repository remain accessible through GitHub.
 
-- **[News] I am actively searching for a PhD program, please contact me!**
-- **May 2023:** **[Jekyll website building tutorial](https://www.bilibili.com/video/BV1ja4y1G7tX/?share_source=copy_web&vd_source=c8936a3bacfd65375f9e88b3bb9a12ba)** have been uploaded to Bilibili (in Chinese)
-- **Feb. 2023:** If you have any problem, please feel free to contact me - [Online Talk 15mins](https://calendly.com/lancecai/meet-with-lance)
-- **Dec. 2022:** My personal website have been implemented and deployed in [caihanlin.com](https://caihanlin.com)
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=GuangLun2000/GuangLun2000.github.io&type=Date)](https://star-history.com/#GuangLun2000/GuangLun2000.github.io&Date)
-
-## Statement
-
-© 2023 Hanlin Cai. Published with [GitHub Pages](https://pages.github.com/), powered by [Jekyll](https://jekyllrb.com/), based on the [Minimal Mistakes](https://mademistakes.com/) theme and [Jason Ansel's site](https://github.com/jansel/jansel.github.io). Source code for this website can be found [here](https://github.com/GuangLun2000/GuangLun2000.github.io). -->
+Originally based on [Hanlin Cai's website](https://github.com/GuangLun2000/GuangLun2000.github.io). See [LICENSE](LICENSE).

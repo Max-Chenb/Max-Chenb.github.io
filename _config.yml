@@ -1,85 +1,42 @@
 title: Biao Chen
-# tagline: Two roads diverged in woods, I took the one less traveled by.
-description: Two roads diverged in woods, I took the one less traveled by.
-#Comment out url when working locally to resolve base urls correctly
-url: https://max-chenb.github.io/
+url: https://max-chenb.github.io
+baseurl: ""
+timezone: America/Detroit
+program: Mechanical Engineering and Scientific Computing
+description: Biao Chen is a Ph.D. candidate in Mechanical Engineering and Scientific Computing at the University of Michigan. He studies explainable AI and computer vision for industrial inspection.
+email: biaochen@umich.edu
+scholar: "https://scholar.google.com/citations?user=DQ9e4wQAAAAJ&hl=en"
+github_url: https://github.com/Max-Chenb
+navigation:
+  - { title: Home, path: / }
+  - { title: Publications, path: /publications/ }
+  - { title: Experience, path: /experience/ }
+  - { title: CV, path: /cv/ }
 
-# Owner/author information
-owner:
-  name: Biao Chen
-  avatar: bchen.jpg
-#  bio:
-  email: mingzhi0278@gmail.com
-  # Social networking links are used in author-bio sidebar. Update and remove as you like.
-  # twitter: lancecai2002
-  # facebook: caihanlin2002
-  github: Max-Chenb
-  # linkedin: hanlin-cai-07b53b23b
-  scholar: https://scholar.google.com/citations?hl=zh-CN&user=DQ9e4wQAAAAJ
-  # instagram: lancecai2002
-  # lastfm:
-  # tumblr:
-  # For Google Authorship https://plus.google.com/authorship
-  # google_plus:
-
-# Analytics and webmaster tools stuff goes here
-# https://search.google.com/search-console/ownership
-google_verify: "SkiyuGpJOKT74vv5GmXLvYXXDkXy4v8VWPtbelYz3Hs"
-
-# https://ssl.bing.com/webmaster/configure/verify/ownership Option 2 content= goes here
-# bing_verify: ""
-
-# Links to include in top navigation
-# For external links add external: true
-links:
-  - title: About Me
-    url: /
-  - title: Publications
-    url: /publications/
-  - title: Projects
-    url: /projects/
-  - title: Awards
-    url: /awards/
-  # - title: Hobbies
-  #   url: /hobbies/
-  # - title: Blogs
-  #   url: /blogs/
-
-# http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-timezone: China/Beijing
-future: true
-highlighter: rouge
-# markdown: kramdown
-# markdown: redcarpet
-# pygments: true
-
-
-# https://github.com/mojombo/jekyll/wiki/Permalinks
-permalink:   /:categories/:title
-
-
-kramdown:
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  enable_coderay: false
-
-  # coderay:
-  #   coderay_line_numbers:
-  #   coderay_line_numbers_start: 1
-  #   coderay_tab_width: 4
-  #   coderay_bold_every: 10
-  #   coderay_css: class
-
-
-# disqus settings:
-disqus:
-  shortname: lancecai
-
-include: [".htaccess"]
-exclude: ["lib", "config.rb", "Capfile", "config", "log", "Rakefile", "Rakefile.rb", "tmp", "less", "minimal-mistakes.sublime-project", "minimal-mistakes.sublime-workspace"]
-
-
-# Latest update in 2023/05/01 by Hanlin Cai.
-# URL: https://caihanlin.com/
+# Keep old source material and private documents out of the Pages build.
+exclude:
+  - projects.md
+  - file
+  - backup
+  - blogs
+  - blogs.md
+  - hobbies.md
+  - publications-zh.md
+  - awards-zh.md
+  - CNAME
+  - googlefb025e8ad13f176c.html
+  - bchen.jpg
+  - images/bchen.jpg
+  - fav.ico
+  - fav.png
+  - images/favicon.ico
+  - images/favicon.png
+  - assets/js
+  - assets/less
+  - assets/fonts
+  - assets/css/main.css
+  - assets/css/ie.css
+  - README.md
+  - tmp
+  - vendor
+  - node_modules

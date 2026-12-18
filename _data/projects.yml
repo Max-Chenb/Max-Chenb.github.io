@@ -1,0 +1,17 @@
+- title: Batch Adaptive Defect Segmentation Networks Based on Feature Matching
+  figure: match.png
+  pdf: Match.pdf
+- title: Batch Adaptive Defect Segmentation Networks Based on Feature Alignment
+  figure: stn.png
+  pdf: BANet.pdf
+- title: Lightweight Real-Time Segmentation Network for Surface Defect Detection
+  figure: A_Net.png
+  pdf: ANet.pdf
+- title: Lightweight Convolutional Neural Networks for Surface Defect Segmentation Based on Neural Architecture Search
+  figure: SDI_NAS.png
+  pdf: SDINAS.pdf
+- title: Robot-Based High-Quality Grinding of Large Thermoplastic Composite Members
+  figure: robot.png
+- title: "Trading strategy: a multi-dimensional market trading decision model"
+  figure: 2202981.png
+  pdf: 2202981.pdf
