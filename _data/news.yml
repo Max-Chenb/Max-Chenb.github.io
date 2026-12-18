@@ -1,15 +1,18 @@
 # Newest first. The homepage displays the first five items.
 - month: "2026-04"
-  text: 'Our paper <a href="https://doi.org/10.3390/app16083875">Light SDI-NAS</a> appeared in <em>Applied Sciences</em>.'
-  zh: '我们的 <a href="https://doi.org/10.3390/app16083875">Light SDI-NAS</a> 论文发表于 <em>Applied Sciences</em>。'
+  text: '<em>Applied Sciences</em> published our paper on <a href="https://doi.org/10.3390/app16083875">Light SDI-NAS</a> for surface defect segmentation.'
+  zh: '我们关于表面缺陷分割的论文 <a href="https://doi.org/10.3390/app16083875">Light SDI-NAS</a> 发表于 <em>Applied Sciences</em>。'
+- month: "2026-02"
+  text: 'The journal version of our <a href="https://doi.org/10.1109/TCE.2025.3637896">BA-Net</a> paper appeared in <em>IEEE Transactions on Consumer Electronics</em>.'
+  zh: '<a href="https://doi.org/10.1109/TCE.2025.3637896">BA-Net</a> 期刊版发表于 <em>IEEE Transactions on Consumer Electronics</em>。'
 - month: "2025-12"
-  text: 'We released <a href="https://arxiv.org/abs/2512.04323">Bayes-DIC Net</a>, a preprint on uncertainty in digital image correlation.'
-  zh: '我们在 arXiv 发布了 <a href="https://arxiv.org/abs/2512.04323">Bayes-DIC Net</a> 预印本，研究数字图像相关法中的不确定性。'
+  text: 'Our preprint <a href="https://arxiv.org/abs/2512.04323">Bayes-DIC Net</a> on estimating uncertainty in digital image correlation appeared on arXiv.'
+  zh: '我们在 arXiv 上发布了 <a href="https://arxiv.org/abs/2512.04323">Bayes-DIC Net</a> 预印本，研究数字图像相关法中的测量不确定性。'
 - month: "2025-08"
   text: I passed my Ph.D. qualifying exam at the University of Michigan.
   zh: '通过密歇根大学博士资格考试。'
 - month: "2024-09"
-  text: 'I received a <a href="https://micde.umich.edu/member/biao-chen/">MICDE Fellowship</a> for the 2024–25 academic year.'
+  text: 'I received a <a href="https://micde.umich.edu/member/biao-chen/">MICDE Fellowship</a> at the University of Michigan for the 2024–25 academic year.'
   zh: '获得密歇根大学 2024–2025 学年 <a href="https://micde.umich.edu/member/biao-chen/">MICDE 奖学金</a>。'
 - month: "2024-08"
   text: I began my Ph.D. in Mechanical Engineering at the University of Michigan.
@@ -18,25 +21,25 @@
   text: 'I graduated from Huazhong University of Science and Technology with Outstanding Graduate honors. I am grateful to Professors <a href="https://en-mse.hust.edu.cn/info/1055/1255.htm">Bin Li</a>, <a href="https://en-mse.hust.edu.cn/info/1103/2733.htm">Huan Zhao</a>, and <a href="https://en-mse.hust.edu.cn/info/1120/2103.htm">Wenyong Yu</a> for their guidance.'
   zh: '本科毕业于华中科技大学，获评优秀毕业生。感谢<a href="https://nerc.hust.edu.cn/info/1395/1481.htm">李斌</a>、<a href="https://mse.hust.edu.cn/info/1142/1342.htm">赵欢</a>和<a href="https://mse.hust.edu.cn/info/1145/1440.htm">余文勇</a>老师的指导。'
 - month: "2024-01"
-  text: '<em>Knowledge-Based Systems</em> accepted our <a href="https://doi.org/10.1016/j.knosys.2024.111451">paper on feature matching for defect segmentation</a>.'
-  zh: '我们关于特征匹配与缺陷分割的<a href="https://doi.org/10.1016/j.knosys.2024.111451">论文</a>获 <em>Knowledge-Based Systems</em> 录用。'
+  text: '<em>Knowledge-Based Systems</em> accepted our paper on <a href="https://doi.org/10.1016/j.knosys.2024.111451">BGNet</a>, which uses feature matching to segment surface defects across different backgrounds.'
+  zh: '我们的 <a href="https://doi.org/10.1016/j.knosys.2024.111451">BGNet</a> 论文获 <em>Knowledge-Based Systems</em> 录用。该方法利用特征匹配，在不同背景下分割表面缺陷。'
 - month: "2023-12"
-  text: '<em>Measurement</em> accepted our <a href="https://doi.org/10.1016/j.measurement.2023.113998">paper on learning from inconsistent labels</a>.'
-  zh: '我们关于如何从不一致的标注中学习的<a href="https://doi.org/10.1016/j.measurement.2023.113998">论文</a>获 <em>Measurement</em> 录用。'
+  text: '<em>Measurement</em> accepted our paper on <a href="https://doi.org/10.1016/j.measurement.2023.113998">learning from inconsistent labels</a> in surface defect segmentation.'
+  zh: '<em>Measurement</em> 录用了我们关于<a href="https://doi.org/10.1016/j.measurement.2023.113998">表面缺陷分割中标注不一致问题</a>的论文。'
 - month: "2023-11"
-  text: '<em>IEEE Transactions on Instrumentation and Measurement</em> accepted our paper on <a href="https://doi.org/10.1109/TIM.2023.3341115">A-Net</a>.'
-  zh: '我们的 <a href="https://doi.org/10.1109/TIM.2023.3341115">A-Net</a> 论文获 <em>IEEE Transactions on Instrumentation and Measurement</em> 录用。'
+  text: '<em>IEEE Transactions on Instrumentation and Measurement</em> accepted our paper on <a href="https://doi.org/10.1109/TIM.2023.3341115">A-Net</a>, a lightweight network for real-time surface defect segmentation.'
+  zh: '我们的 <a href="https://doi.org/10.1109/TIM.2023.3341115">A-Net</a> 论文获 <em>IEEE Transactions on Instrumentation and Measurement</em> 录用。该轻量级网络可实时分割表面缺陷。'
 - month: "2023-07"
-  text: 'IECON 2023 accepted our <a href="https://doi.org/10.1109/IECON51785.2023.10312239">paper on background-adaptive surface defect detection</a>.'
-  zh: '我们关于背景自适应表面缺陷检测的<a href="https://doi.org/10.1109/IECON51785.2023.10312239">论文</a>获 IECON 2023 录用。'
+  text: 'IECON 2023 accepted our conference paper on <a href="https://doi.org/10.1109/IECON51785.2023.10312239">BA-Net</a> for background-adaptive surface defect detection.'
+  zh: '我们的 <a href="https://doi.org/10.1109/IECON51785.2023.10312239">BA-Net</a> 会议论文获 IECON 2023 录用，研究如何在背景变化时检测表面缺陷。'
 - month: "2023-07"
-  text: 'I started a remote research project with <a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/guo-ping.html">Prof. Ping Guo</a> at Northwestern University.'
-  zh: '开始在美国西北大学<a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/guo-ping.html">郭平老师</a>的指导下开展线上研究。'
+  text: 'I began working remotely with <a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/guo-ping.html">Prof. Ping Guo</a> in the <a href="https://pingguo.mech.northwestern.edu/">Advanced Intelligent Manufacturing Laboratory</a> at Northwestern University.'
+  zh: '在美国西北大学<a href="https://www.mccormick.northwestern.edu/research-faculty/directory/profiles/guo-ping.html">郭平老师</a>的指导下，开始参与<a href="https://pingguo.mech.northwestern.edu/">先进智能制造实验室</a>的线上科研工作。'
 - month: "2023-04"
-  text: Our project received an Excellent rating in the National College Student Innovation and Entrepreneurship Program.
-  zh: '团队的国家级大学生创新创业训练计划项目获评优秀结题。'
+  text: 'Our project earned an “Excellent” rating in the final review of the National College Student Innovation and Entrepreneurship Program.'
+  zh: '团队承担的国家级大学生创新创业训练计划项目在结题评审中获评优秀。'
 - month: "2022-05"
-  text: Our team received an Honorable Mention in the Mathematical Contest in Modeling.
+  text: Our team earned an Honorable Mention in the Mathematical Contest in Modeling (MCM).
   zh: '团队获美国大学生数学建模竞赛二等奖（Honorable Mention）。'
 - month: "2021-12"
   text: I won First Prize in the Asian Engineering Mechanics Competition.
