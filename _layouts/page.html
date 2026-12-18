@@ -10,5 +10,19 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  <dialog id="email-dialog" aria-labelledby="email-heading">
+    <form method="dialog">
+      <h2 id="email-heading">Email Biao Chen</h2>
+      <button aria-label="Close" class="close-email">×</button>
+    </form>
+    <div class="email-address">
+      <input type="text" readonly aria-label="Email address" value="{{ site.email }}" autofocus>
+      <button type="button" id="copy-email">Copy</button>
+    </div>
+    <p role="status"></p>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ site.email | url_encode }}" target="_blank" rel="noopener noreferrer">Compose in Gmail ↗</a>
+    <a href="mailto:{{ site.email }}">Open default mail app</a>
+  </dialog>
+  <script src="/assets/email.js"></script>
 </body>
 </html>

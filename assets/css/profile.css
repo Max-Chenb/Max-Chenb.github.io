@@ -47,6 +47,18 @@ nav a[aria-current]::after, nav a:hover::after { transform: scaleX(1) }
 .bio a, .timeline a, .history a { font-weight: 600 }
 .contact { gap: 28px; margin-top: 24px; font-size: 1rem }
 .contact a { gap: 8px; color: var(--navy) }
+#email-dialog { width: min(390px, 100% - 28px); padding: clamp(15px, 5vw, 26px); color: var(--ink); border: 0; border-radius: 14px; box-shadow: 0 16px 52px #00274c36 }
+#email-dialog:not([open]) { display: none }
+#email-dialog::backdrop { background: #001b3690 }
+#email-dialog form, .email-address { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+#email-dialog h2 { font-size: 1.65rem }
+#email-dialog button { border: 0; cursor: pointer; color: var(--navy); background: transparent; font: inherit }
+#email-dialog .close-email { font-size: 1.7rem; line-height: 1; padding: 5px 9px }
+.email-address { margin: 18px 0 12px; background: #f1f5f8; border-radius: 7px; padding: 6px 6px 6px 10px }
+.email-address input { font: inherit; font-size: clamp(.8rem, 4vw, 1rem); color: var(--navy); background: transparent; border: none; padding: 0; min-width: 0; flex: 1 }
+#email-dialog #copy-email { padding: 8px 12px; color: white; background: var(--navy); border-radius: 5px; font-size: .9rem; font-weight: 600 }
+#email-dialog a { display: block; padding-block: 8px; font-weight: 600; font-size: .96rem }
+#email-dialog p { color: var(--muted); font-size: .88rem }
 .github { fill: currentColor; stroke: none }
 .block { padding: 38px 0 43px; border-top: 1px solid var(--line) }
 .heading { gap: 14px; flex-wrap: wrap }
@@ -136,7 +148,7 @@ pre { font-size: .88rem; background: #f1f5f8; color: var(--ink); white-space: pr
 }
 @media print {
   @page { margin: 16mm }
-  .mast,.foot,.print,.skip,.resources { display: none }
+  .mast,.foot,.print,.skip,.resources,#email-dialog { display: none }
   body { font: 10pt/1.35 Arial, sans-serif; color: black }
   .sheet, .wrap { margin: 0; max-width: none; width: 100% }
   .sheet h1 { font-size: 26pt }

@@ -7,7 +7,7 @@ description: Academic CV of Biao Chen, Ph.D. candidate in Mechanical Engineering
 ---
 <div class="sheet">
   <div class="heading"><h1>Biao Chen</h1><button type="button" class="print" onclick="window.print()">Print / Save PDF</button></div>
-  <p class="cv-intro">Ph.D. Candidate in {{ site.program }}<br>University of Michigan, Ann Arbor<br><a href="mailto:{{ site.email }}">{{ site.email }}</a> · <a href="{{ site.url }}">{{ site.url }}</a></p>
+  <p class="cv-intro">Ph.D. Candidate in {{ site.program }}<br>University of Michigan, Ann Arbor<br><a href="mailto:{{ site.email }}" data-email>{{ site.email }}</a> · <a href="{{ site.url }}">{{ site.url }}</a></p>
   {% include experience.html %}
   <section>
     <h2>Honors &amp; awards</h2>
