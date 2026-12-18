@@ -30,5 +30,6 @@ permalink: /zh/
 <section class="block">
   <div class="heading"><h2>代表性论文</h2><a class="more" href="/zh/publications/">全部论文 <span aria-hidden="true">→</span></a></div>
   {% include author-key.html %}
-  {% for paper in site.data.papers %}{% if paper.selected %}{% include paper.html %}{% endif %}{% endfor %}
+  {% assign featured = site.data.papers | where_exp: "paper", "paper.selected_order != nil" | sort: "selected_order" %}
+  {% for paper in featured %}{% include paper.html %}{% endfor %}
 </section>

@@ -9,7 +9,6 @@
   pages: "3875"
   doi: 10.3390/app16083875
   pdf: https://www.mdpi.com/2076-3417/16/8/3875/pdf
-  selected: true
 - key: niu2026background
   year: 2026
   title: Background-Adaptive Neural Networks for Surface Mount Device Defect Segmentation by Comparing With Positive Samples
@@ -20,6 +19,7 @@
   issue: "1"
   pages: "825--837"
   doi: 10.1109/TCE.2025.3637896
+  selected_order: 3
 - key: chen2025bayes
   year: 2025
   title: "Bayes-DIC Net: Estimating Digital Image Correlation Uncertainty with Bayesian Neural Networks"
@@ -28,7 +28,6 @@
   venue: arXiv
   arxiv: "2512.04323"
   pdf: https://arxiv.org/pdf/2512.04323
-  selected: true
 - key: chen2024feature
   year: 2024
   title: Feature matching driven background generalization neural networks for surface defect segmentation
@@ -39,6 +38,7 @@
   pages: "111451"
   doi: 10.1016/j.knosys.2024.111451
   pdf: /mypaper/Match.pdf
+  selected_order: 2
 - key: niu2024scoring
   year: 2024
   title: Scoring Bayesian Neural Networks for learning from inconsistent labels in surface defect segmentation
@@ -60,7 +60,7 @@
   doi: 10.1109/TIM.2023.3341115
   pdf: /mypaper/ANet.pdf
   code: https://github.com/Max-Chenb/A-Net
-  selected: true
+  selected_order: 1
 - key: niu2023background
   year: 2023
   title: Background-Adaptive Surface Defect Detection Neural Networks via Positive Samples
