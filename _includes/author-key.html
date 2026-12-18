@@ -1,1 +1,3 @@
-<p class="credit"><span>* Corresponding author</span> <span>† Equal contribution</span></p>
+{% assign key_lang = page.lang | default: 'en' %}
+{% assign key_ui = site.data.ui[key_lang] %}
+<p class="credit"><span>* {{ key_ui.corresponding }}</span> <span>† {{ key_ui.equal }}</span></p>

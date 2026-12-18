@@ -12,3 +12,7 @@ Academic website at [max-chenb.github.io](https://max-chenb.github.io/), built w
 The build exclusions in `_config.yml` control the generated site only. Files committed to a public repository remain accessible through GitHub.
 
 Originally based on [Hanlin Cai's website](https://github.com/GuangLun2000/GuangLun2000.github.io). See [LICENSE](LICENSE).
+
+## 简体中文
+
+The six pages under `zh/` mirror the English routes. The language switcher pairs paths by adding or removing `/zh`. Keep the navigation, metadata and sitemap in sync when adding pages. Edit interface labels in `_data/ui.yml`, and add a `zh` field to news and honors entries. The research and service sections use `_includes/experience.html` and `_includes/experience-zh.html`. Both languages share one publication list with original English titles, author order, venues and BibTeX.

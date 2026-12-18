@@ -4,7 +4,12 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% for item in site.navigation %}<url><loc>{{ site.url }}{{ item.path }}</loc></url>
-  {% endfor %}<url><loc>{{ site.url }}/news/</loc></url>
+  {% for item in site.navigation %}
+  <url><loc>{{ site.url }}{{ item.path }}</loc></url>
+  <url><loc>{{ site.url }}/zh{{ item.path }}</loc></url>
+  {% endfor %}
+  <url><loc>{{ site.url }}/news/</loc></url>
+  <url><loc>{{ site.url }}/zh/news/</loc></url>
   <url><loc>{{ site.url }}/awards/</loc></url>
+  <url><loc>{{ site.url }}/zh/awards/</loc></url>
 </urlset>

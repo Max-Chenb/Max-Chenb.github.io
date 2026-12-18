@@ -8,10 +8,10 @@ email: mingzhi0278@gmail.com
 scholar: "https://scholar.google.com/citations?user=DQ9e4wQAAAAJ&hl=en"
 github_url: https://github.com/Max-Chenb
 navigation:
-  - { title: Home, path: / }
-  - { title: Publications, path: /publications/ }
-  - { title: Experience, path: /experience/ }
-  - { title: CV, path: /cv/ }
+  - { title: Home, zh: 首页, path: / }
+  - { title: Publications, zh: 论文, path: /publications/ }
+  - { title: Experience, zh: 学术经历, path: /experience/ }
+  - { title: CV, zh: 简历, path: /cv/ }
 
 # Keep old source material and private documents out of the Pages build.
 exclude:

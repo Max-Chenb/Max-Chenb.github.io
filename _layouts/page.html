@@ -1,10 +1,16 @@
 <!doctype html>
-<html lang="en">
+{% assign lang = page.lang | default: 'en' %}
+{% assign ui = site.data.ui[lang] %}
+{% assign en_url = page.url | remove_first: '/zh' %}
+{% assign zh_url = en_url | prepend: '/zh' %}
+{% assign prefix = '' %}
+{% if lang == 'zh-Hans' %}{% assign prefix = '/zh' %}{% endif %}
+<html lang="{{ lang }}">
 <head>
   {% include head.html %}
 </head>
 <body class="{{ page.section }}">
-  <a href="#main" class="skip">Skip to content</a>
+  <a href="#main" class="skip">{{ ui.skip }}</a>
   {% include navigation.html %}
   <main id="main" class="wrap">
     {{ content }}
@@ -12,16 +18,16 @@
   {% include footer.html %}
   <dialog id="email-dialog" aria-labelledby="email-heading">
     <form method="dialog">
-      <h2 id="email-heading">Email Biao Chen</h2>
-      <button aria-label="Close" class="close-email">×</button>
+      <h2 id="email-heading">{{ ui.email_heading }}</h2>
+      <button aria-label="{{ ui.close }}" class="close-email">×</button>
     </form>
     <div class="email-address">
-      <input type="text" readonly aria-label="Email address" value="{{ site.email }}" autofocus>
-      <button type="button" id="copy-email">Copy</button>
+      <input type="text" readonly aria-label="{{ ui.address }}" value="{{ site.email }}" autofocus>
+      <button type="button" id="copy-email">{{ ui.copy }}</button>
     </div>
-    <p role="status"></p>
-    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ site.email | url_encode }}" target="_blank" rel="noopener noreferrer">Compose in Gmail ↗</a>
-    <a href="mailto:{{ site.email }}">Open default mail app</a>
+    <p role="status" data-copied="{{ ui.copied }}" data-manual="{{ ui.manual }}"></p>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to={{ site.email | url_encode }}" target="_blank" rel="noopener noreferrer">{{ ui.gmail }} ↗</a>
+    <a href="mailto:{{ site.email }}">{{ ui.mail_app }}</a>
   </dialog>
   <script src="/assets/email.js"></script>
 </body>

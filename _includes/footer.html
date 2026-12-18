@@ -1,9 +1,9 @@
 <footer class="wrap foot">
-  <span>© {{ site.time | date: '%Y' }} Biao Chen</span>
+  <span>© {{ site.time | date: '%Y' }} {{ ui.name }}</span>
   <div>
-    <a href="mailto:{{ site.email }}" data-email>Email</a>
-    <a href="{{ site.scholar | escape }}">Scholar</a>
+    <a href="mailto:{{ site.email }}" data-email>{{ ui.email }}</a>
+    <a href="{{ site.scholar | replace: 'hl=en', ui.scholar_query | escape }}">{{ ui.short_scholar }}</a>
     <a href="{{ site.github_url }}">GitHub</a>
-    <a href="{{ site.github_url }}/Max-Chenb.github.io">Site source</a>
+    <a href="{{ site.github_url }}/Max-Chenb.github.io">{{ ui.source }}</a>
   </div>
 </footer>

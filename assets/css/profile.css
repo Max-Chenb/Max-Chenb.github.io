@@ -34,6 +34,18 @@ nav a:not(.cv-link)::after { content: ""; position: absolute; bottom: 3px; inset
 nav a[aria-current]::after, nav a:hover::after { transform: scaleX(1) }
 .cv-link, .print { background: var(--navy); border-radius: 6px; color: white; gap: 7px; padding: 8px 17px; font-size: .94rem }
 .cv-link:hover, .print:hover { background: var(--link) }
+.language { color: var(--link); white-space: nowrap }
+.language:lang(zh) { font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif }
+:root:lang(zh) body { font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif }
+:root:lang(zh) h1, :root:lang(zh) h2 { font-family: "Songti SC", "STSong", "SimSun", serif; font-weight: 700; letter-spacing: .01em }
+:root:lang(zh) .identity h1 { font-family: "Kaiti SC", KaiTi, STKaiti, serif; font-weight: 500; letter-spacing: .03em }
+:root:lang(zh) .identity h1 span { font-family: var(--serif); letter-spacing: -.025em; vertical-align: .09em; margin-left: 0 }
+:root:lang(zh) .role span { white-space: nowrap }
+:root:lang(zh) time { white-space: nowrap }
+@media screen {
+  :root:lang(zh) .bio p { line-height: 1.9 }
+  :root:lang(zh) .timeline li { line-height: 1.75 }
+}
 .intro { display: grid; grid-template-columns: minmax(0,1fr) 246px; column-gap: clamp(45px, 7vw, 105px); padding: 65px 16px 60px 0 }
 .identity h1 { font-size: clamp(3.5rem, 5.5vw, 4.75rem); line-height: 1; letter-spacing: -.05em }
 .identity h1 span { font: 400 .45em/1 KaiTi, STKaiti, "Songti SC", serif; color: var(--muted); letter-spacing: .06em; display: inline-block; margin-left: .22em; vertical-align: .13em }
@@ -139,6 +151,8 @@ pre { font-size: .88rem; background: #f1f5f8; color: var(--ink); white-space: pr
   .sheet h1 { font-size: 2.35rem }
   .more { font-size: .86rem }
   .timeline li { grid-template-columns: 72px 1fr; gap: 10px }
+  :root:lang(zh) .timeline li { grid-template-columns: 84px 1fr }
+  :root:lang(zh) .role { text-wrap: wrap }
   time, .history li > span { font-size: .82rem }
   .history li { display: block }
   .labs li { grid-template-columns: 1fr; gap: 3px; margin-top: 12px }

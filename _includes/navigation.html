@@ -1,13 +1,18 @@
 <header class="mast">
   <div class="wrap bar">
-    <a class="brand" href="/" aria-label="Biao Chen home">BC<span>.</span></a>
-    <nav aria-label="Main">
+    <a class="brand" href="{{ prefix }}/" aria-label="{{ ui.home_label }}">BC<span>.</span></a>
+    <nav aria-label="{{ ui.main }}">
       {% for item in site.navigation %}
-      <a href="{{ item.path }}"{% if page.url == item.path %} aria-current="page"{% endif %}{% if item.title == 'CV' %} class="cv-link"{% endif %}>
+      <a href="{{ prefix }}{{ item.path }}"{% if en_url == item.path %} aria-current="page"{% endif %}{% if item.title == 'CV' %} class="cv-link"{% endif %}>
         {% if item.title == 'CV' %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg>{% endif %}
-        {{ item.title }}
+        {% if lang == 'zh-Hans' %}{{ item.zh }}{% else %}{{ item.title }}{% endif %}
       </a>
       {% endfor %}
+      {% if lang == 'zh-Hans' %}
+      <a class="language" href="{{ en_url }}" lang="en" hreflang="en">English</a>
+      {% else %}
+      <a class="language" href="{{ zh_url }}" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+      {% endif %}
     </nav>
   </div>
 </header>

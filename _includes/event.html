@@ -1,3 +1,9 @@
+{% assign year_number = item.month | slice: 0, 4 %}
+{% assign month_number = item.month | slice: 5, 2 | plus: 0 %}
+{% if page.lang == 'zh-Hans' %}
+<li><time datetime="{{ item.month }}">{{ year_number }}年{{ month_number }}月</time><span>{{ item.zh }}</span></li>
+{% else %}
 {% assign months = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec' | split: ' ' %}
-{% assign month_index = item.month | slice: 5, 2 | minus: 1 %}
-<li><time datetime="{{ item.month }}">{{ months[month_index] }} {{ item.month | slice: 0, 4 }}</time><span>{{ item.text }}</span></li>
+{% assign month_index = month_number | minus: 1 %}
+<li><time datetime="{{ item.month }}">{{ months[month_index] }} {{ year_number }}</time><span>{{ item.text }}</span></li>
+{% endif %}

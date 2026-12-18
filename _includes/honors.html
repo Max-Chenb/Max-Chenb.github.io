@@ -1,5 +1,7 @@
 <ul class="history honors">
   {% for honor in site.data.honors %}
-  <li><span>{{ honor.year }}</span><div>{% if honor.url %}<a href="{{ honor.url }}">{{ honor.title }}</a>{% else %}{{ honor.title }}{% endif %}</div></li>
+  {% assign label = honor.title %}
+  {% if page.lang == 'zh-Hans' %}{% assign label = honor.zh %}{% endif %}
+  <li><span>{{ honor.year }}</span><div>{% if honor.url %}<a href="{{ honor.url }}">{{ label }}</a>{% else %}{{ label }}{% endif %}</div></li>
   {% endfor %}
 </ul>

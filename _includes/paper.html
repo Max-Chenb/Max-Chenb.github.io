@@ -1,16 +1,18 @@
+{% assign paper_lang = page.lang | default: 'en' %}
+{% assign paper_ui = site.data.ui[paper_lang] %}
 {% if paper.arxiv %}{% assign link = paper.arxiv | prepend: 'https://arxiv.org/abs/' %}{% else %}{% assign link = paper.doi | prepend: 'https://doi.org/' %}{% endif %}
 <article class="paper" id="{{ paper.key }}">
-  <h3><a href="{{ link }}">{{ paper.title | escape }}</a></h3>
+  <h3 lang="en"><a href="{{ link }}">{{ paper.title | escape }}</a></h3>
   {% assign names = paper.authors | split: ', ' %}
-  <p class="byline">{% for name in names %}{% unless forloop.first %}, {% endunless %}{% if name == 'Biao Chen' %}<strong>{{ name }}</strong>{% else %}{{ name | escape }}{% endif %}{% if paper.equal contains name %}<sup title="Equal contribution">†</sup>{% endif %}{% if paper.corresponding contains name %}<sup title="{% if paper.corresponding.size > 1 %}Co-corresponding author{% else %}Corresponding author{% endif %}">*</sup>{% endif %}{% endfor %}</p>
-  <p class="venue"><em>{{ paper.venue }}</em>{% if paper.arxiv %} {{ paper.arxiv }} · Preprint{% endif %}{% if paper.volume %} {{ paper.volume }}{% endif %}{% if paper.issue %}({{ paper.issue }}){% endif %}{% if paper.pages %}, {{ paper.pages | replace: '--', '–' }}{% endif %} · {{ paper.year }}</p>
+  <p class="byline">{% for name in names %}{% unless forloop.first %}, {% endunless %}{% if name == 'Biao Chen' %}<strong>{{ name }}</strong>{% else %}{{ name | escape }}{% endif %}{% if paper.equal contains name %}<sup title="{{ paper_ui.equal }}">†</sup>{% endif %}{% if paper.corresponding contains name %}<sup title="{% if paper.corresponding.size > 1 %}{{ paper_ui.co_corresponding }}{% else %}{{ paper_ui.corresponding }}{% endif %}">*</sup>{% endif %}{% endfor %}</p>
+  <p class="venue"><em>{{ paper.venue }}</em>{% if paper.arxiv %} {{ paper.arxiv }} · {{ paper_ui.preprint }}{% endif %}{% if paper.volume %} {{ paper.volume }}{% endif %}{% if paper.issue %}({{ paper.issue }}){% endif %}{% if paper.pages %}, {{ paper.pages | replace: '--', '–' }}{% endif %} · {{ paper.year }}</p>
   {% unless page.section == 'cv' %}
   <div class="resources">
     <a href="{{ link }}">{% if paper.arxiv %}arXiv{% else %}DOI{% endif %}</a>
-    {% if paper.pdf %}<a href="{{ paper.pdf }}">{% if paper.pdf contains '/mypaper/' %}Manuscript PDF{% else %}PDF{% endif %}</a>{% endif %}
-    {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
+    {% if paper.pdf %}<a href="{{ paper.pdf }}">{% if paper.pdf contains '/mypaper/' %}{{ paper_ui.manuscript }}{% else %}PDF{% endif %}</a>{% endif %}
+    {% if paper.code %}<a href="{{ paper.code }}">{{ paper_ui.code }}</a>{% endif %}
     <details>
-      <summary>BibTeX</summary>
+      <summary>{{ paper_ui.cite }}</summary>
       <pre><code>@{% if paper.conference %}inproceedings{% elsif paper.arxiv %}misc{% else %}article{% endif %}{{ '{' }}{{ paper.key }},
   title = {{ '{' }}{{ '{' }}{{ paper.title | escape }}}},
   author = {{ '{' }}{{ paper.authors | replace: ', ', ' and ' }}},

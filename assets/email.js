@@ -17,11 +17,11 @@
   dialog.querySelector('#copy-email').addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(address.value);
-      status.textContent = 'Email address copied.';
+      status.textContent = status.dataset.copied;
     } catch {
       address.focus();
       address.select();
-      status.textContent = 'Copy the selected address manually.';
+      status.textContent = status.dataset.manual;
     }
   });
   dialog.addEventListener('click', (event) => {
