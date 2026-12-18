@@ -1,13 +1,13 @@
 {% if paper.arxiv %}{% assign link = paper.arxiv | prepend: 'https://arxiv.org/abs/' %}{% else %}{% assign link = paper.doi | prepend: 'https://doi.org/' %}{% endif %}
 <article class="paper" id="{{ paper.key }}">
   <h3><a href="{{ link }}">{{ paper.title | escape }}</a></h3>
-  {% capture byline %}<strong>Biao Chen</strong>{% if paper.role %} <span class="credit">({{ paper.role }})</span>{% endif %}{% endcapture %}
-  <p>{{ paper.authors | replace: 'Biao Chen', byline }}</p>
+  {% assign names = paper.authors | split: ', ' %}
+  <p class="byline">{% for name in names %}{% unless forloop.first %}, {% endunless %}{% if name == 'Biao Chen' %}<strong>{{ name }}</strong>{% else %}{{ name | escape }}{% endif %}{% if paper.equal contains name %}<sup title="Equal contribution">†</sup>{% endif %}{% if paper.corresponding contains name %}<sup title="{% if paper.corresponding.size > 1 %}Co-corresponding author{% else %}Corresponding author{% endif %}">*</sup>{% endif %}{% endfor %}</p>
   <p class="venue"><em>{{ paper.venue }}</em>{% if paper.arxiv %} {{ paper.arxiv }} · Preprint{% endif %}{% if paper.volume %} {{ paper.volume }}{% endif %}{% if paper.issue %}({{ paper.issue }}){% endif %}{% if paper.pages %}, {{ paper.pages | replace: '--', '–' }}{% endif %} · {{ paper.year }}</p>
   {% unless page.section == 'cv' %}
   <div class="resources">
     <a href="{{ link }}">{% if paper.arxiv %}arXiv{% else %}DOI{% endif %}</a>
-    {% if paper.pdf %}<a href="{{ paper.pdf }}">PDF</a>{% endif %}
+    {% if paper.pdf %}<a href="{{ paper.pdf }}">{% if paper.pdf contains '/mypaper/' %}Manuscript PDF{% else %}PDF{% endif %}</a>{% endif %}
     {% if paper.code %}<a href="{{ paper.code }}">Code</a>{% endif %}
     <details>
       <summary>BibTeX</summary>

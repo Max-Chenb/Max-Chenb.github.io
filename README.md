@@ -5,6 +5,7 @@ Academic website at [max-chenb.github.io](https://max-chenb.github.io/), built w
 - Edit the introduction in `index.md` and contact information in `_config.yml`.
 - Keep `_data/news.yml` in reverse chronological order. Home shows five entries and `/news/` shows all years.
 - Update `_data/papers.yml` for publications, BibTeX and the CV. Use `selected: true` to feature a paper.
+- Check each author name and its position against the final published byline. Populate `corresponding` and `equal` from the author notes for that specific version. For preprints use the latest public version.
 - Experience and CV share `_includes/experience.html` and `_data/honors.yml`. The archived Projects page (`projects.md` and `_data/projects.yml`) is excluded from the site.
 - Run `jekyll serve` with a local Jekyll installation. The site uses no custom plugins.
 

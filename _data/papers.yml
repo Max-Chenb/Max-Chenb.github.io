@@ -2,7 +2,7 @@
   year: 2026
   title: "Light SDI-NAS: Lightweight Convolutional Neural Networks for Surface Defect Segmentation Based on Neural Architecture Search"
   authors: Qingshi Chen, Biao Chen, Xianshi Jia, Kai Li
-  role: Corresponding author
+  corresponding: [Biao Chen]
   venue: Applied Sciences
   volume: "16"
   issue: "8"
@@ -14,6 +14,7 @@
   year: 2026
   title: Background-Adaptive Neural Networks for Surface Mount Device Defect Segmentation by Comparing With Positive Samples
   authors: Tongzhi Niu, Biao Chen, Yexin Fan, Kai Li, Fuqiang Zhong, Bin Li, Hui Zhang
+  corresponding: [Biao Chen, Hui Zhang]
   venue: IEEE Transactions on Consumer Electronics
   volume: "72"
   issue: "1"
@@ -23,6 +24,7 @@
   year: 2025
   title: "Bayes-DIC Net: Estimating Digital Image Correlation Uncertainty with Bayesian Neural Networks"
   authors: Biao Chen, Zhenhua Lei, Yahui Zhang, Tongzhi Niu
+  corresponding: [Yahui Zhang]
   venue: arXiv
   arxiv: "2512.04323"
   pdf: https://arxiv.org/pdf/2512.04323
@@ -31,6 +33,7 @@
   year: 2024
   title: Feature matching driven background generalization neural networks for surface defect segmentation
   authors: Biao Chen, Tongzhi Niu, Ruoqi Zhang, Hang Zhang, Yuchen Lin, Bin Li
+  corresponding: [Tongzhi Niu]
   venue: Knowledge-Based Systems
   volume: "287"
   pages: "111451"
@@ -40,15 +43,17 @@
   year: 2024
   title: Scoring Bayesian Neural Networks for learning from inconsistent labels in surface defect segmentation
   authors: Tongzhi Niu, Biao Chen, Qianhang Lyu, Bei Li, Wei Luo, Zhenrong Wang, Bin Li
+  corresponding: [Zhenrong Wang]
   venue: Measurement
   volume: "225"
   pages: "113998"
   doi: 10.1016/j.measurement.2023.113998
-  pdf: /mypaper/ScoreBNN.pdf
 - key: chen2024anet
   year: 2024
   title: "A-Net: An A-Shape Lightweight Neural Network for Real-Time Surface Defect Segmentation"
   authors: Biao Chen, Tongzhi Niu, Wenyong Yu, Ruoqi Zhang, Zhenrong Wang, Bin Li
+  equal: [Biao Chen, Tongzhi Niu]
+  corresponding: [Wenyong Yu]
   venue: IEEE Transactions on Instrumentation and Measurement
   volume: "73"
   pages: "1--14"
@@ -60,7 +65,8 @@
   year: 2023
   title: Background-Adaptive Surface Defect Detection Neural Networks via Positive Samples
   authors: Tongzhi Niu, Biao Chen, Zhenrong Wang, Ruoqi Zhang, Bin Li
-  role: Co-first author
+  equal: [Tongzhi Niu, Biao Chen]
+  corresponding: [Bin Li]
   venue: 49th Annual Conference of the IEEE Industrial Electronics Society (IECON)
   conference: true
   pages: "1--9"

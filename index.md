@@ -27,5 +27,6 @@ permalink: /
 </section>
 <section class="block">
   <div class="heading"><h2>Selected publications</h2><a class="more" href="/publications/">All publications <span aria-hidden="true">→</span></a></div>
+  {% include author-key.html %}
   {% for paper in site.data.papers %}{% if paper.selected %}{% include paper.html %}{% endif %}{% endfor %}
 </section>

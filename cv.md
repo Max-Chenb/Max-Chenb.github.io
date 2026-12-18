@@ -15,6 +15,7 @@ description: Academic CV of Biao Chen, Ph.D. candidate in Mechanical Engineering
   </section>
   <section class="cv-papers">
     <h2>Publications &amp; preprints</h2>
+    {% include author-key.html %}
     {% for paper in site.data.papers %}{% include paper.html %}{% endfor %}
   </section>
 </div>

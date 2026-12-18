@@ -7,6 +7,7 @@ description: Papers and preprints by Biao Chen on industrial inspection, defect 
 ---
 <div class="sheet">
   <div class="heading"><h1>Publications</h1><a class="more" href="{{ site.scholar | escape }}">Google Scholar ↗</a></div>
+  {% include author-key.html %}
   {% assign last_year = 0 %}
   {% for paper in site.data.papers %}
     {% if paper.year != last_year %}
