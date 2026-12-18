@@ -20,7 +20,6 @@ en:
   corresponding: "Corresponding author"
   co_corresponding: "Co-corresponding author"
   preprint: "Preprint"
-  manuscript: "Manuscript PDF"
   code: "Code"
   cite: "BibTeX"
 zh-Hans:
@@ -45,6 +44,5 @@ zh-Hans:
   corresponding: "通讯作者"
   co_corresponding: "共同通讯作者"
   preprint: "预印本"
-  manuscript: "作者稿 PDF"
   code: "代码"
   cite: "引用（BibTeX）"

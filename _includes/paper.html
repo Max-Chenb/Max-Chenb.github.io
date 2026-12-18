@@ -9,7 +9,6 @@
   {% unless page.section == 'cv' %}
   <div class="resources">
     <a href="{{ link }}">{% if paper.arxiv %}arXiv{% else %}DOI{% endif %}</a>
-    {% if paper.pdf %}<a href="{{ paper.pdf }}">{% if paper.pdf contains '/mypaper/' %}{{ paper_ui.manuscript }}{% else %}PDF{% endif %}</a>{% endif %}
     {% if paper.code %}<a href="{{ paper.code }}">{{ paper_ui.code }}</a>{% endif %}
     <details>
       <summary>{{ paper_ui.cite }}</summary>
