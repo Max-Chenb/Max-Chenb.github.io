@@ -10,6 +10,15 @@
   doi: 10.3390/app16083875
   pdf: https://www.mdpi.com/2076-3417/16/8/3875/pdf
   selected: true
+- key: niu2026background
+  year: 2026
+  title: Background-Adaptive Neural Networks for Surface Mount Device Defect Segmentation by Comparing With Positive Samples
+  authors: Tongzhi Niu, Biao Chen, Yexin Fan, Kai Li, Fuqiang Zhong, Bin Li, Hui Zhang
+  venue: IEEE Transactions on Consumer Electronics
+  volume: "72"
+  issue: "1"
+  pages: "825--837"
+  doi: 10.1109/TCE.2025.3637896
 - key: chen2025bayes
   year: 2025
   title: "Bayes-DIC Net: Estimating Digital Image Correlation Uncertainty with Bayesian Neural Networks"

@@ -15,10 +15,4 @@ description: Papers and preprints by Biao Chen on industrial inspection, defect 
     {% endif %}
     {% include paper.html %}
   {% endfor %}
-  <h2>Competition paper</h2>
-  <article class="paper">
-    <h3><a href="/mypaper/2202981.pdf">Trading strategy: a multi-dimensional market trading decision model</a></h3>
-    <p><strong>Biao Chen</strong>, Yunshu Zhou, Lanlin Zhu</p>
-    <p class="venue">Mathematical Contest in Modeling · 2022</p>
-  </article>
 </div>
